@@ -1,6 +1,6 @@
 # Best IPTV Guide 2026: Everything You Need to Know Before Choosing an IPTV Service
 
-<a "https://playvoraiptv.com/clients/aff.php?aff=1">🚀Join Today... </a>
+<ahttps://playvoraiptv.com/clients/aff.php?aff=1">🚀Join Today... </a>
 
 
 **Tested Iptv 2026:**
